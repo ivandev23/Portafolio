@@ -1,6 +1,6 @@
 (function () {
   const es = {
-    "ui.title": "Ivan Mejía (Nuz777) — Desarrollo Web Full Stack",
+    "ui.title": "Ivan Mejía (IvánDev23) — Desarrollo Web Full Stack",
     "ui.lang": "Cambiar idioma",
     "ui.theme": "Cambiar tema",
     "ui.menu": "Abrir menú",
@@ -24,7 +24,7 @@
     "about.eyebrow": "Sobre mí",
     "about.title": "Experiencia con foco en calidad",
     "about.p1":
-      "Soy Iván Mejía (Nuz777), desarrollador full stack. Trabajo con .NET/C#, ASP.NET, JavaScript, TypeScript, React, Next.js, Python, PHP y Docker, aplicando buenas prácticas en cada etapa: diseño, desarrollo, pruebas y empaquetado con Docker.",
+      "Soy Iván Mejía (IvánDev23), desarrollador full stack. Trabajo con .NET/C#, ASP.NET, JavaScript, TypeScript, React, Next.js, Python, PHP y Docker, aplicando buenas prácticas en cada etapa: diseño, desarrollo, pruebas y empaquetado con Docker.",
     "about.p2":
       "Me centro en entregar productos mantenibles y listos para producción con pruebas automatizadas y contenedores Docker para empaquetado consistente.",
 "about.l1":
@@ -186,7 +186,7 @@
   };
 
   const en = {
-    "ui.title": "Ivan Mejia (Nuz777) — Web Development",
+    "ui.title": "Ivan Mejia (IvánDev23) — Web Development",
     "ui.lang": "Change language",
     "ui.theme": "Toggle theme",
     "ui.menu": "Open menu",
@@ -210,7 +210,7 @@
     "about.eyebrow": "About me",
     "about.title": "Experience focused on quality",
     "about.p1":
-      "I am Iván Mejía (Nuz777), a full stack developer. I work with .NET/C#, ASP.NET, JavaScript, TypeScript, React, Next.js, Python, PHP and Docker, applying good practices at every stage: design, development, testing and Docker packaging.",
+      "I am Iván Mejía (IvánDev23), a full stack developer. I work with .NET/C#, ASP.NET, JavaScript, TypeScript, React, Next.js, Python, PHP and Docker, applying good practices at every stage: design, development, testing and Docker packaging.",
     "about.p2":
       "I focus on delivering maintainable, production-ready products with automated testing and Docker containers for consistent packaging.",
 "about.l1":

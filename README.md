@@ -1,8 +1,8 @@
-# Portafolio · Iván Mejía (Nuz777)
+# Portafolio · Iván Mejía (IvánDev23)
 
 Portafolio personal de desarrollo web full stack: proyectos, stack tecnológico, servicios y contacto.
 
-**Sitio:** https://nuz777.github.io/Portafolio/
+**Sitio:** https://ivandev23.github.io/Portafolio/
 
 ## Características
 
