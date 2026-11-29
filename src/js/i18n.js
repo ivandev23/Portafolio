@@ -14,7 +14,7 @@
     "hero.eyebrow": "Desarrollador Full Stack",
     "hero.role": "Soluciones web sólidas, de la idea al despliegue.",
     "hero.sub":
-      "Construyo aplicaciones web modernas y confiables con arquitectura limpia y pruebas automatizadas.",
+      "Desarrollo software con código limpio, infraestructura sólida e impacto real.",
     "hero.cta1": "Contáctame",
     "hero.cta2": "Ver proyectos",
     "hero.availPre": "Disponible para",
@@ -200,7 +200,7 @@
     "hero.eyebrow": "Full Stack Developer",
     "hero.role": "Solid web solutions, from idea to deployment.",
     "hero.sub":
-      "I build modern, reliable web applications with clean architecture and automated testing.",
+      "I build software with clean code, solid infrastructure, and real impact.",
     "hero.cta1": "Contact me",
     "hero.cta2": "View projects",
     "hero.availPre": "Available for",
