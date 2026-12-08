@@ -50,6 +50,7 @@
             <li><a href="#sobre-mi" data-i18n="nav.sobre">Sobre mí</a></li>
             <li><a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a></li>
             <li><a href="#servicios" data-i18n="nav.servicios">Servicios</a></li>
+            <li><a href="#planes" data-i18n="nav.planes">Planes</a></li>
             <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
           </ul>
           <button class="lang-toggle" data-lang-toggle aria-label="Cambiar idioma">EN</button>
@@ -89,6 +90,7 @@
       <a href="#sobre-mi" data-i18n="nav.sobre" onclick="closeMenu()">Sobre mí</a>
       <a href="#proyectos" data-i18n="nav.proyectos" onclick="closeMenu()">Proyectos</a>
       <a href="#servicios" data-i18n="nav.servicios" onclick="closeMenu()">Servicios</a>
+      <a href="#planes" data-i18n="nav.planes" onclick="closeMenu()">Planes</a>
       <a href="#contacto" data-i18n="nav.contacto" onclick="closeMenu()">Contacto</a>
       <a href="#contacto" class="btn btn-primary" data-i18n="hero.cta1" onclick="closeMenu()">Contáctame</a>
       <button class="fs-toggle fs-toggle--menu" data-fs-toggle data-i18n-attr="aria-label:ui.fsEnter" aria-label="Pantalla completa">
@@ -124,13 +126,6 @@
         <div class="hero-photo fade-in" style="transition-delay: 0.12s">
           <div class="hero-photo-frame">
             <img src="./public/img/nuz.png" alt="Ivan Mejía" />
-          </div>
-          <div class="hero-photo-card">
-            <span class="avail-dot" aria-hidden="true"></span>
-            <div>
-              <strong data-i18n="hero.cardDisp">Disponible</strong>
-              <span data-i18n="hero.cardNew">para nuevos proyectos</span>
-            </div>
           </div>
         </div>
       </div>
@@ -191,7 +186,13 @@
             </div>
             <div class="profile-row">
               <span data-i18n="about.email">Email</span>
-              <strong>ivandavidmejiamendez@gmail.com</strong>
+              <a href="mailto:ivandavidmejiamendez@gmail.com" class="btn btn-primary profile-email-btn">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polyline points="22 6 12 13 2 6" />
+                  <rect x="2" y="3" width="20" height="18" rx="2" />
+                </svg>
+                <span data-i18n="contact.write">Escríbeme</span>
+              </a>
             </div>
           </aside>
         </div>
@@ -888,6 +889,97 @@
       </div>
     </section>
 
+    <section id="planes" class="section-alt">
+      <div class="container">
+        <div class="section-head fade-in">
+          <p class="eyebrow" data-i18n="plans.eyebrow">Planes Freelance</p>
+          <h2 class="section-title" data-i18n="plans.title">Inversión clara según tu proyecto</h2>
+          <p class="section-sub" data-i18n="plans.sub">
+            Elige el plan que mejor se adapte a lo que necesitas hoy, con entregas definidas y código limpio.
+          </p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card fade-in">
+            <div class="plan-head">
+              <span class="plan-tag" data-i18n="plans.p1.tag">Básico</span>
+              <h3 class="plan-name" data-i18n="plans.p1.name">Landing / Web Esencial</h3>
+              <p class="plan-desc" data-i18n="plans.p1.desc">
+                Ideal para negocios, marcas personales o lanzamientos que necesitan presencia profesional rápida.
+              </p>
+            </div>
+            <div class="plan-price">
+              <strong>$600.000</strong>
+              <span>COP</span>
+            </div>
+            <ul class="plan-features">
+              <li data-i18n="plans.p1.f1">Diseño moderno y 100% adaptable a móviles</li>
+              <li data-i18n="plans.p1.f2">Hasta 4 secciones personalizadas</li>
+              <li data-i18n="plans.p1.f3">Botón de WhatsApp y formulario de contacto</li>
+              <li data-i18n="plans.p1.f4">SEO básico y despliegue en producción</li>
+              <li data-i18n="plans.p1.f5">Entrega estimada: 5 a 7 días</li>
+            </ul>
+            <a href="mailto:ivandavidmejiamendez@gmail.com?subject=Cotizaci%C3%B3n%20Plan%20Esencial%20($600.000)" class="btn btn-outline plan-cta" data-i18n="plans.cta">
+              Solicitar plan
+            </a>
+          </article>
+
+          <article class="plan-card featured fade-in" style="transition-delay: 0.08s">
+            <span class="plan-badge" data-i18n="plans.badge">Más popular</span>
+            <div class="plan-head">
+              <span class="plan-tag" data-i18n="plans.p2.tag">Profesional</span>
+              <h3 class="plan-name" data-i18n="plans.p2.name">Web + Backend / Panel</h3>
+              <p class="plan-desc" data-i18n="plans.p2.desc">
+                Para negocios en crecimiento que necesitan datos dinámicos, base de datos y autogestión.
+              </p>
+            </div>
+            <div class="plan-price">
+              <strong>$1.200.000</strong>
+              <span>COP</span>
+            </div>
+            <ul class="plan-features">
+              <li data-i18n="plans.p2.f1">Todo lo incluido en el Plan Esencial</li>
+              <li data-i18n="plans.p2.f2">Panel administrativo para gestionar contenido</li>
+              <li data-i18n="plans.p2.f3">API REST + base de datos (.NET, Node.js o Python)</li>
+              <li data-i18n="plans.p2.f4">Inicio de sesión y control de roles</li>
+              <li data-i18n="plans.p2.f5">Entrega estimada: 2 a 3 semanas</li>
+            </ul>
+            <a href="mailto:ivandavidmejiamendez@gmail.com?subject=Cotizaci%C3%B3n%20Plan%20Profesional%20($1.200.000)" class="btn btn-primary plan-cta" data-i18n="plans.cta">
+              Solicitar plan
+            </a>
+          </article>
+
+          <article class="plan-card fade-in" style="transition-delay: 0.16s">
+            <div class="plan-head">
+              <span class="plan-tag" data-i18n="plans.p3.tag">A medida</span>
+              <h3 class="plan-name" data-i18n="plans.p3.name">Sistema Full Stack Pro</h3>
+              <p class="plan-desc" data-i18n="plans.p3.desc">
+                Aplicaciones completas, MVPs o plataformas con integraciones avanzadas y despliegue dedicado.
+              </p>
+            </div>
+            <div class="plan-price">
+              <strong>$2.000.000</strong>
+              <span>COP</span>
+            </div>
+            <ul class="plan-features">
+              <li data-i18n="plans.p3.f1">Arquitectura Full Stack escalable a medida</li>
+              <li data-i18n="plans.p3.f2">Pasarelas de pago, webhooks o APIs externas</li>
+              <li data-i18n="plans.p3.f3">Despliegue en VPS / Cloud con Docker y CI/CD</li>
+              <li data-i18n="plans.p3.f4">Soporte prioritario y 30 días de garantía</li>
+              <li data-i18n="plans.p3.f5">Entrega estimada: 3 a 5 semanas</li>
+            </ul>
+            <a href="mailto:ivandavidmejiamendez@gmail.com?subject=Cotizaci%C3%B3n%20Plan%20Full%20Stack%20Pro%20($2.000.000)" class="btn btn-outline plan-cta" data-i18n="plans.cta">
+              Solicitar plan
+            </a>
+          </article>
+        </div>
+
+        <p class="plans-note fade-in" data-i18n="plans.note">
+          Valores expresados en pesos colombianos (COP). El alcance final se ajusta según los requerimientos de tu proyecto.
+        </p>
+      </div>
+    </section>
+
     <section id="contacto">
       <div class="container">
         <div class="contact-card fade-in">
@@ -991,6 +1083,7 @@
               <li><a href="#inicio" data-i18n="nav.inicio">Inicio</a></li>
               <li><a href="#sobre-mi" data-i18n="nav.sobre">Sobre mí</a></li>
               <li><a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a></li>
+              <li><a href="#planes" data-i18n="nav.planes">Planes</a></li>
               <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
             </ul>
           </div>
