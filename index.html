@@ -27,7 +27,7 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
-    <link rel="stylesheet" href="./src/styles/globals.css?v=7" />
+    <link rel="stylesheet" href="./src/styles/globals.css?v=8" />
     <link rel="stylesheet" href="./src/styles/stockpro.css?v=1" />
     <script>
       try {
@@ -53,6 +53,16 @@
             <li><a href="#planes" data-i18n="nav.planes">Planes</a></li>
             <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
           </ul>
+          <a
+            href="https://pmodern-sigma.vercel.app/"
+            class="casual-btn"
+            data-casual-btn
+            data-i18n-attr="aria-label:nav.casualAria"
+            aria-label="Ir a Modo casual"
+          >
+            <span class="casual-btn-dot" aria-hidden="true"></span>
+            <span data-i18n="nav.casual">Modo casual</span>
+          </a>
           <button class="lang-toggle" data-lang-toggle aria-label="Cambiar idioma">EN</button>
           <button class="fs-toggle" data-fs-toggle data-i18n-attr="aria-label:ui.fsEnter" aria-label="Pantalla completa">
             <svg class="icon-expand" viewBox="0 0 24 24">
@@ -1085,6 +1095,46 @@
             </a>
           </div>
         </footer>
+      </div>
+    </div>
+
+    <!-- PANTALLA DE CARGA PARA MODO CASUAL -->
+    <div
+      id="casualLoader"
+      class="casual-loader"
+      aria-hidden="true"
+      role="status"
+      aria-live="polite"
+      aria-label="Cargando Modo casual"
+    >
+      <div class="casual-loader-backdrop" aria-hidden="true"></div>
+      <div class="casual-loader-card">
+        <div class="casual-loader-visual" aria-hidden="true">
+          <span class="casual-orbit casual-orbit--outer"></span>
+          <span class="casual-orbit casual-orbit--inner"></span>
+          <span class="casual-loader-core">π</span>
+        </div>
+        <p class="casual-loader-eyebrow" data-i18n="casual.eyebrow">Cambiando de entorno</p>
+        <h2 class="casual-loader-title" data-i18n="casual.title">Cargando Modo casual</h2>
+        <p class="casual-loader-sub" data-i18n="casual.sub">
+          Conectando con la versión casual del portafolio...
+        </p>
+        <div class="casual-loader-bar" aria-hidden="true">
+          <span class="casual-loader-bar-fill"></span>
+        </div>
+        <div class="casual-loader-url">
+          <span class="casual-loader-url-dot" aria-hidden="true"></span>
+          <span>https://pmodern-sigma.vercel.app/</span>
+        </div>
+        <a
+          href="https://pmodern-sigma.vercel.app/"
+          class="casual-loader-fallback"
+          id="casualFallbackLink"
+          data-i18n="casual.fallback"
+          hidden
+        >
+          ¿Tarda demasiado? Haz clic aquí para continuar
+        </a>
       </div>
     </div>
 

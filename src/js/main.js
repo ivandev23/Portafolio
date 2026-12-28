@@ -260,7 +260,10 @@ document.querySelectorAll("[data-count]").forEach((el) => counterObserver.observ
 
   function onMouseMove(e) {
     const modalEl = document.getElementById("imageLightbox");
-    if (modalEl && modalEl.classList.contains("is-open")) {
+    if (
+      (modalEl && modalEl.classList.contains("is-open")) ||
+      document.body.classList.contains("casual-loading")
+    ) {
       if (inZone) hideCursor();
       return;
     }
@@ -602,5 +605,79 @@ document.querySelectorAll("[data-count]").forEach((el) => counterObserver.observ
       e.preventDefault();
       closeModal(e);
     }
+  });
+})();
+
+// ── REDIRECCIÓN A MODO CASUAL CON PANTALLA DE CARGA ──
+(() => {
+  const TARGET_URL = "https://pmodern-sigma.vercel.app/";
+  const triggers = document.querySelectorAll("[data-casual-btn]");
+  const loader = document.getElementById("casualLoader");
+  const fallbackLink = document.getElementById("casualFallbackLink");
+  if (!triggers.length || !loader) return;
+
+  let isRedirecting = false;
+  let navTimer = null;
+  let fallbackTimer = null;
+
+  function resetLoader() {
+    isRedirecting = false;
+    if (navTimer) {
+      clearTimeout(navTimer);
+      navTimer = null;
+    }
+    if (fallbackTimer) {
+      clearTimeout(fallbackTimer);
+      fallbackTimer = null;
+    }
+    loader.classList.remove("is-active");
+    loader.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("casual-loading");
+    if (fallbackLink) fallbackLink.hidden = true;
+  }
+
+  function startCasualRedirect(url) {
+    if (isRedirecting) return;
+    isRedirecting = true;
+
+    if (typeof closeMenu === "function") closeMenu();
+
+    loader.classList.add("is-active");
+    loader.setAttribute("aria-hidden", "false");
+    document.body.classList.add("casual-loading");
+    if (fallbackLink) {
+      fallbackLink.href = url;
+      fallbackLink.hidden = true;
+    }
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const entranceDelay = reducedMotion ? 180 : 650;
+
+    navTimer = setTimeout(() => {
+      navTimer = null;
+      window.location.assign(url);
+    }, entranceDelay);
+
+    fallbackTimer = setTimeout(() => {
+      fallbackTimer = null;
+      if (fallbackLink && isRedirecting) {
+        fallbackLink.hidden = false;
+      }
+    }, 8000);
+  }
+
+  triggers.forEach((el) => {
+    el.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+        return;
+      }
+      e.preventDefault();
+      const targetUrl = el.getAttribute("href") || TARGET_URL;
+      startCasualRedirect(targetUrl);
+    });
+  });
+
+  window.addEventListener("pageshow", () => {
+    resetLoader();
   });
 })();
